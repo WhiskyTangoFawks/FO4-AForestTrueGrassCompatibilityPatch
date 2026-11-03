@@ -1,0 +1,27 @@
+{
+  "FormKey": "10980A:Fallout4.esm",
+  "EditorID": "LMarshGrass01",
+  "TextureSet": "10D530:Fallout4.esm",
+  "MaterialType": "012F46:Fallout4.esm",
+  "HavokFriction": 30,
+  "HavokRestitution": 30,
+  "TextureSpecularExponent": 30,
+  "Grasses": [
+    "08B122:Fallout4.esm",
+    "0878FF:Fallout4.esm",
+    "109809:Fallout4.esm",
+    "10C70C:Fallout4.esm",
+    "0AB72F:Fallout4.esm",
+    "00080C:A Forest.esp",
+    "01FA86:A Forest.esp",
+    "000801:TrueGrass.esp",
+    "000800:TrueGrass.esp",
+    "000803:TrueGrass.esp",
+    "000807:TrueGrass.esp",
+    "000805:TrueGrass.esp",
+    "00080A:TrueGrass.esp",
+    "000810:TrueGrass.esp",
+    "000811:TrueGrass.esp",
+    "000FBC:TrueGrass.esp"
+  ]
+}

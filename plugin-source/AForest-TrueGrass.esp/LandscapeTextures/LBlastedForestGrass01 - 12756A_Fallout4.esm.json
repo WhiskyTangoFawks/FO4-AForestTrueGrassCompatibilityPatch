@@ -1,0 +1,29 @@
+{
+  "FormKey": "12756A:Fallout4.esm",
+  "EditorID": "LBlastedForestGrass01",
+  "TextureSet": "127569:Fallout4.esm",
+  "MaterialType": "012F46:Fallout4.esm",
+  "HavokFriction": 30,
+  "HavokRestitution": 30,
+  "TextureSpecularExponent": 30,
+  "Grasses": [
+    "0C55F0:Fallout4.esm",
+    "12C090:Fallout4.esm",
+    "013AE1:Fallout4.esm",
+    "039DBF:Fallout4.esm",
+    "12C09A:Fallout4.esm",
+    "000809:A Forest.esp",
+    "000806:A Forest.esp",
+    "00E93A:A Forest.esp",
+    "01FA84:A Forest.esp",
+    "01FA86:A Forest.esp",
+    "01D407:Fallout4.esm",
+    "000803:TrueGrass.esp",
+    "000802:TrueGrass.esp",
+    "000804:TrueGrass.esp",
+    "08E9EB:Fallout4.esm",
+    "00080A:TrueGrass.esp",
+    "000811:TrueGrass.esp",
+    "000FB9:TrueGrass.esp"
+  ]
+}
